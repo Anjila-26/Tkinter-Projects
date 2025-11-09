@@ -1,0 +1,26 @@
+[
+  {
+    "text": "Buying Groceries",
+    "completed": false,
+    "priority": "High",
+    "created": "2025-11-06T12:34:32.642549"
+  },
+  {
+    "text": "Doing Exercise",
+    "completed": false,
+    "priority": "High",
+    "created": "2025-11-06T12:34:38.488018"
+  },
+  {
+    "text": "Making Coffee",
+    "completed": false,
+    "priority": "Medium",
+    "created": "2025-11-06T12:34:44.560305"
+  },
+  {
+    "text": "Watching Pokemon",
+    "completed": false,
+    "priority": "High",
+    "created": "2025-11-06T12:34:52.079443"
+  }
+]
